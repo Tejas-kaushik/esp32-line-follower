@@ -8,6 +8,9 @@ The emphasis of this project is engineering process: a fixed-rate control loop
 isolated on its own CPU core, a motor plant that is measured and linearised
 before tuning, sensor calibration persisted to flash, and enough instrumentation
 to debug the system by reading data instead of guessing.
+![The robot](docs/images/robot.jpg)
+*Built from discrete components on a 2WD chassis: ESP32, L298N driver, and a
+5-channel IR array mounted ahead of the wheels for look-ahead.*
 
 <!-- Replace these two with your real screenshots. They are the first thing a
      reader sees — keep them. -->
